@@ -1,0 +1,48 @@
+{
+    "version": "7",
+    "dialect": "postgresql",
+    "entries": [
+        {
+            "idx": 0,
+            "version": "7",
+            "when": 1777995712380,
+            "tag": "0000_chilly_human_torch",
+            "breakpoints": true
+        },
+        {
+            "idx": 1,
+            "version": "7",
+            "when": 1778005359805,
+            "tag": "0001_special_bloodscream",
+            "breakpoints": true
+        },
+        {
+            "idx": 2,
+            "version": "7",
+            "when": 1778066635473,
+            "tag": "0002_superb_vengeance",
+            "breakpoints": true
+        },
+        {
+            "idx": 3,
+            "version": "7",
+            "when": 1778077581876,
+            "tag": "0003_petite_obadiah_stane",
+            "breakpoints": true
+        },
+        {
+            "idx": 4,
+            "version": "7",
+            "when": 1778089429743,
+            "tag": "0004_known_paladin",
+            "breakpoints": true
+        },
+        {
+            "idx": 5,
+            "version": "7",
+            "when": 1778090037479,
+            "tag": "0005_good_gabe_jones",
+            "breakpoints": true
+        }
+    ]
+}
